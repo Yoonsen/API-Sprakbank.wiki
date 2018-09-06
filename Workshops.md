@@ -1,0 +1,1 @@
+Registry of workshops and similar co-working events with contributions to the documentation of the APIs.
